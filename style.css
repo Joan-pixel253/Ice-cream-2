@@ -1,0 +1,83 @@
+.home {html {
+    scroll-behavior: smooth;
+}
+    background-image: url("scoopella.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: #ffd1dc;
+    min-height: 100vh;
+    margin: 0;
+}
+h1 {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: middle;
+    padding: 40px;
+}
+nav a{
+    color:deeppink
+}
+nav {
+    text-decoration: none;
+    margin: 10px;
+}
+header {
+    font-family: "Pacifico", cursive;
+  font-weight: 900;
+  font-style: bold;
+  color: deeppink;
+  font-size: larger;
+  font-weight: bold;
+}
+.hero {
+    display: flex;
+    flex-wrap: wrap;                /* stacks on phones */
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.hero img {
+    width: 220px;
+    max-width: 80%;
+}
+.hero a {
+    display: inline-block;
+    background: deeppink;
+    color: white; 
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+.menu-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    box-shadow:  0 6px 15px rgba(176, 48, 96, 0.25);
+}
+.card img {
+    width: 120px;
+}
+h2 {
+    text-align: center;
+}
+footer {
+    color:deeppink
+}
+.hours {
+    font-size: 24px;
+}
